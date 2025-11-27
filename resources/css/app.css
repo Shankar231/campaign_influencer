@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[type='text']:focus,[type='number']:focus,[type='date']:focus{
+    --tw-ring-shadow:0px;
+}
